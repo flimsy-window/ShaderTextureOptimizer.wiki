@@ -3,7 +3,9 @@
 > If you don't have an addons directory, copy "addons/shader_texture_optimizer/" to "res://"
 
 2. In _Project Settings_, refresh plugins and enable _ShaderTextureOptimizer_
-> The plugin defaults to being in the Left Bottom-Right dock, next to the FileSystem tab
+> The plugin defaults to being in the Left Bottom-Right dock, next to the FileSystem tab.
+> If the tab isn't visible check, check if there is a little arrow next to FileSystem tab, it can be sneaky. 
+> > If still not there, open "_plugin.gd_", and change **DOCK_SLOT_LEFT_BR** to **DOCK_SLOT_LEFT_UL** and reload project.
 
 ***
 
