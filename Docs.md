@@ -18,7 +18,7 @@
 3. Set filename, if not set defaults to total milliseconds engine has been open
 > If not set, defaults to total milliseconds engine has been open
 
-4. Generate!
+4. Generate! (you know you've wanted to press it)
 > All output is saved to "res://"
 
 5. Drag new texture into shader and change accordingly
